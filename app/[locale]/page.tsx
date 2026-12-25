@@ -9,6 +9,9 @@ import { loadCellsFromDB } from '../utils/indexedDB';
 
 export default function Home() {
   const { t, locale } = useI18n();
+  const copyrightStartYear = 2026;
+  const currentYear = new Date().getFullYear();
+  const copyrightYears = currentYear > copyrightStartYear ? `${copyrightStartYear}\u2013${currentYear}` : String(currentYear);
 
   const [cells, setCells] = useState<GameCell[]>(
     (t('cell_titles') as string[]).map((title, index) => ({
@@ -102,6 +105,7 @@ export default function Home() {
           <p className="whitespace-nowrap text-xs sm:text-sm">{t('footer.credit')}</p>
         </div>
         <p className="flex items-center justify-center">{t('footer.powered_by')}</p>
+        <p className="mt-1 text-xs text-gray-500" suppressHydrationWarning>© {copyrightYears} GitHub@Hisou-Tenshi</p>
         <p className="mt-2 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs">
           <span>网站政策：</span>
           <a className="text-blue-500 hover:underline" href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a>
