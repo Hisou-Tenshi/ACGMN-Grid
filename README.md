@@ -239,4 +239,12 @@ vercel env pull .env.local
 
 ## 六、许可证
 
-MIT许可证 - 详情请参阅[LICENSE](LICENSE)文件。
+本仓库当前 [LICENSE](LICENSE) 文件包含完整的 **GNU AGPL v3.0（AGPL-3.0）** 许可证文本，并保留了原作 `game-grid` 的 **MIT License（`Copyright (c) 2025 苍旻白轮`）** 文本；原作的 MIT 许可声明继续适用于其原始部分（见本文件顶部的说明），不能移除上游版权声明。引用、封面图片与第三方素材的版权归各自权利人所有。
+
+本应用部署在 `https://acggrid.hisoutenshi.uk/` 时，同时适用主站的网站政策：
+
+- [服务条款](https://hisoutenshi.uk/terms-and-conditions/)
+- [隐私政策](https://hisoutenshi.uk/privacy-policy/)（已说明网格的 localStorage / IndexedDB 本地存储、Bangumi 等搜索接口、外部徽章/计数图、Vercel Web Analytics 及配置 ID 时的 Google Analytics）
+- [文本内容条款（All Rights Reserved + No Capture）](https://hisoutenshi.uk/terms-and-conditions/#content-license)
+
+主站政策仅对软件代码保留 AGPL（第三方/上游许可另按原声明），维护者原创的非代码网站文字改为保留所有权利并附加 No Capture（来自 `the-shop/mitnc` 的 NC 指 **No Capture** 而非 NonCommercial），并泛化覆盖 `hisoutenshi.uk` 下所有现有及未来子域名与根域名所有现有及未来文件夹/路径。

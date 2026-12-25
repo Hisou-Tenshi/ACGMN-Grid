@@ -102,6 +102,15 @@ export default function Home() {
           <p className="whitespace-nowrap text-xs sm:text-sm">{t('footer.credit')}</p>
         </div>
         <p className="flex items-center justify-center">{t('footer.powered_by')}</p>
+        <p className="mt-2 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs">
+          <span>网站政策：</span>
+          <a className="text-blue-500 hover:underline" href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a>
+          <a className="text-blue-500 hover:underline" href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a>
+          <a className="text-blue-500 hover:underline" href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a>
+        </p>
+        <p className="mt-1 text-xs leading-relaxed">
+          代码许可见 <a className="text-blue-500 hover:underline" href="https://github.com/Hisou-Tenshi/ACGMN-Grid/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>（AGPL-3.0，上游 game-grid 原作 MIT 保留）；本网站原创非代码文字保留所有权利并适用 No Capture，第三方封面作品版权归各自权利人。
+        </p>
         <p className="mt-1 flex items-center justify-center gap-2">
           <a
             href="https://github.com/Hisou-Tenshi/ACGMN-Grid/"
